@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "airport-barnaul",
+    "name": "Аэропорт Барнаул (BAX)",
+    "region": "Алтайский край"
+  },
+  {
+    "id": "airport-gorno-altaysk",
+    "name": "Аэропорт Горно-Алтайск (RGK)",
+    "region": "Алтай Республика"
+  },
+  {
+    "id": "airport-irkutsk",
+    "name": "Аэропорт Иркутск (IKT)",
+    "region": "Иркутская область"
+  },
+  {
+    "id": "airport-kazan",
+    "name": "Аэропорт Казань (KZN)",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "airport-kemerovo",
+    "name": "Аэропорт Кемерово (KEJ)",
+    "region": "Кемеровская область"
+  },
+  {
+    "id": "airport-khrabrovo",
+    "name": "Аэропорт Храброво (KGD)",
+    "region": "Калининградская область"
+  },
+  {
+    "id": "airport-koltsovo",
+    "name": "Аэропорт Кольцово (SVX)",
+    "region": "Свердловская область"
+  },
+  {
+    "id": "airport-mineralnye-vody",
+    "name": "Аэропорт Минеральные Воды (MRV)",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "airport-novokuznetsk",
+    "name": "Аэропорт Новокузнецк (NOZ)",
+    "region": "Кемеровская область"
+  },
+  {
+    "id": "airport-pulkovo",
+    "name": "Аэропорт Пулково (LED)",
+    "region": "Ленинградская область"
+  },
+  {
+    "id": "airport-sheremetyevo",
+    "name": "Аэропорт Шереметьево (SVO)",
+    "region": "Московская область"
+  },
+  {
+    "id": "airport-sochi",
+    "name": "Аэропорт Сочи (AER)",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "airport-tolmachevo",
+    "name": "Аэропорт Толмачёво (OVB)",
+    "region": "Новосибирская область"
+  },
+  {
+    "id": "gorod-abakan",
+    "name": "Абакан",
+    "region": "Хакасия Республика"
+  },
+  {
+    "id": "gorod-almetevsk",
+    "name": "Альметьевск",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "gorod-alushta",
+    "name": "Алушта",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-amvrosievka",
+    "name": "Амвросиевка",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-anapa",
+    "name": "Анапа",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-arkhangelsk",
+    "name": "Архангельск",
+    "region": "Архангельская область"
+  },
+  {
+    "id": "gorod-armyansk",
+    "name": "Армянск",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-astrakhan",
+    "name": "Астрахань",
+    "region": "Астраханская область"
+  },
+  {
+    "id": "gorod-avdeevka",
+    "name": "Авдеевка",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-balakovo-saratovskaya-obl",
+    "name": "Балаково",
+    "region": "Саратовская область"
+  },
+  {
+    "id": "gorod-barnaul",
+    "name": "Барнаул",
+    "region": "Алтайский край"
+  },
+  {
+    "id": "gorod-baykalsk",
+    "name": "Байкальск",
+    "region": "Иркутская область"
+  },
+  {
+    "id": "gorod-belebey",
+    "name": "Белебей",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-belgorod",
+    "name": "Белгород",
+    "region": "Белгородская область"
+  },
+  {
+    "id": "gorod-belokurikha",
+    "name": "Белокуриха",
+    "region": "Алтайский край"
+  },
+  {
+    "id": "gorod-berdyansk",
+    "name": "Бердянск",
+    "region": "Запорожская область"
+  },
+  {
+    "id": "gorod-boguchar",
+    "name": "Богучар",
+    "region": "Воронежская область"
+  },
+  {
+    "id": "gorod-borovichi",
+    "name": "Боровичи",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "gorod-bratsk-irkutskaya-obl",
+    "name": "Братск",
+    "region": "Иркутская область"
+  },
+  {
+    "id": "gorod-bryansk",
+    "name": "Брянск",
+    "region": "Брянская область"
+  },
+  {
+    "id": "gorod-bugulma",
+    "name": "Бугульма",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "gorod-buzuluk-orenburgskaya-obl",
+    "name": "Бузулук",
+    "region": "Оренбургская область"
+  },
+  {
+    "id": "gorod-chaykovskiy",
+    "name": "Чайковский",
+    "region": "Пермский край"
+  },
+  {
+    "id": "gorod-cheboksary",
+    "name": "Чебоксары",
+    "region": "Чувашская Республика"
+  },
+  {
+    "id": "gorod-chelyabinsk",
+    "name": "Челябинск",
+    "region": "Челябинская область"
+  },
+  {
+    "id": "gorod-cherepovets",
+    "name": "Череповец",
+    "region": "Вологодская область"
+  },
+  {
+    "id": "gorod-cherkessk",
+    "name": "Черкесск",
+    "region": "Карачаево-Черкесская Республика"
+  },
+  {
+    "id": "gorod-dokuchaevsk",
+    "name": "Докучаевск",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-donetsk-donetskaya-narodnaya-resp",
+    "name": "Донецк",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-dudinka-taymyrskiy-dolgano-nenetskiy-ao",
+    "name": "Дудинка",
+    "region": "Таймырский (Долгано-Ненецкий) АО"
+  },
+  {
+    "id": "gorod-dzhankoy-krym-resp",
+    "name": "Джанкой",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-ekaterinburg",
+    "name": "Екатеринбург",
+    "region": "Свердловская область"
+  },
+  {
+    "id": "gorod-enakievo",
+    "name": "Енакиево",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-essentuki",
+    "name": "Ессентуки",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-evpatoriya",
+    "name": "Евпатория",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-feodosiya",
+    "name": "Феодосия",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-gatchina",
+    "name": "Гатчина",
+    "region": "Ленинградская область"
+  },
+  {
+    "id": "gorod-gelendzhik",
+    "name": "Геленджик",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-gorlovka",
+    "name": "Горловка",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-gorno-altaysk",
+    "name": "Горно-Алтайск",
+    "region": "Алтай Республика"
+  },
+  {
+    "id": "gorod-gorod-ussuriysk",
+    "name": "Уссурийск",
+    "region": "Приморский край"
+  },
+  {
+    "id": "gorod-gubakha",
+    "name": "Губаха",
+    "region": "Пермский край"
+  },
+  {
+    "id": "gorod-irkutsk-irkutskaya-obl",
+    "name": "Иркутск",
+    "region": "Иркутская область"
+  },
+  {
+    "id": "gorod-ivanovo",
+    "name": "Иваново",
+    "region": "Ивановская область"
+  },
+  {
+    "id": "gorod-izhevsk",
+    "name": "Ижевск",
+    "region": "Удмуртская Республика"
+  },
+  {
+    "id": "gorod-kaliningrad",
+    "name": "Калининград",
+    "region": "Калининградская область"
+  },
+  {
+    "id": "gorod-kaluga",
+    "name": "Калуга",
+    "region": "Калужская область"
+  },
+  {
+    "id": "gorod-kamensk-shakhtinskiy",
+    "name": "Каменск-Шахтинский",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-kamyshin-volgogradskaya-obl",
+    "name": "Камышин",
+    "region": "Волгоградская область"
+  },
+  {
+    "id": "gorod-kazan",
+    "name": "Казань",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "gorod-kemerovo-kemerovskaya-oblast-kuzbass-obl",
+    "name": "Кемерово",
+    "region": "Кемеровская область"
+  },
+  {
+    "id": "gorod-kerch",
+    "name": "Керчь",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-khabarovsk",
+    "name": "Хабаровск",
+    "region": "Хабаровский край"
+  },
+  {
+    "id": "gorod-kislovodsk",
+    "name": "Кисловодск",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-komsomolsk-na-amure",
+    "name": "Комсомольск-на-Амуре",
+    "region": "Хабаровский край"
+  },
+  {
+    "id": "gorod-kostroma-kostromskaya-obl",
+    "name": "Кострома",
+    "region": "Костромская область"
+  },
+  {
+    "id": "gorod-kramatorsk",
+    "name": "Краматорск",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-krasnodar",
+    "name": "Краснодар",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-krasnoyarsk",
+    "name": "Красноярск",
+    "region": "Красноярский край"
+  },
+  {
+    "id": "gorod-kropotkin-krasnodarskiy-kray",
+    "name": "Кропоткин",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-kumertau",
+    "name": "Кумертау",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-kurakhovo-donetskaya-narodnaya-resp",
+    "name": "Курахово",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-kurchatov-kurskaya-obl",
+    "name": "Курчатов",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-kurgan",
+    "name": "Курган",
+    "region": "Курганская область"
+  },
+  {
+    "id": "gorod-kursk",
+    "name": "Курск",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-lgov-kurskaya-obl",
+    "name": "Льгов",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-lipetsk",
+    "name": "Липецк",
+    "region": "Липецкая область"
+  },
+  {
+    "id": "gorod-lugansk",
+    "name": "Луганск",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "gorod-magnitogorsk",
+    "name": "Магнитогорск",
+    "region": "Челябинская область"
+  },
+  {
+    "id": "gorod-makeevka",
+    "name": "Макеевка",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-makhachkala",
+    "name": "Махачкала",
+    "region": "Дагестан Республика"
+  },
+  {
+    "id": "gorod-mariupol",
+    "name": "Мариуполь",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-maykop",
+    "name": "Майкоп",
+    "region": "Адыгея Республика"
+  },
+  {
+    "id": "gorod-meleuz",
+    "name": "Мелеуз",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-melitopol",
+    "name": "Мелитополь",
+    "region": "Запорожская область"
+  },
+  {
+    "id": "gorod-michurinsk",
+    "name": "Мичуринск",
+    "region": "Тамбовская область"
+  },
+  {
+    "id": "gorod-millerovo",
+    "name": "Миллерово",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+    "name": "Минеральные Воды",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-minsk",
+    "name": "Минск",
+    "region": "Республика Беларусь"
+  },
+  {
+    "id": "gorod-moskva",
+    "name": "Москва",
+    "region": "Москва"
+  },
+  {
+    "id": "gorod-murmansk",
+    "name": "Мурманск",
+    "region": "Мурманская область"
+  },
+  {
+    "id": "gorod-murom-vladimirskaya-obl",
+    "name": "Муром",
+    "region": "Владимирская область"
+  },
+  {
+    "id": "gorod-naberezhnye-chelny-tatarstan-resp",
+    "name": "Набережные Челны",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "gorod-nalchik",
+    "name": "Нальчик",
+    "region": "Кабардино-Балкарская Республика"
+  },
+  {
+    "id": "gorod-naro-fominsk-moskovskaya-obl",
+    "name": "Наро-Фоминск",
+    "region": "Московская область"
+  },
+  {
+    "id": "gorod-neftekamsk",
+    "name": "Нефтекамск",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-neryungri-sakha-yakutiya-resp",
+    "name": "Нерюнгри",
+    "region": "Саха (Якутия) Республика"
+  },
+  {
+    "id": "gorod-nizhnekamsk",
+    "name": "Нижнекамск",
+    "region": "Татарстан Республика"
+  },
+  {
+    "id": "gorod-nizhniy-novgorod",
+    "name": "Нижний Новгород",
+    "region": "Нижегородская область"
+  },
+  {
+    "id": "gorod-nizhniy-tagil",
+    "name": "Нижний Тагил",
+    "region": "Свердловская область"
+  },
+  {
+    "id": "gorod-norilsk",
+    "name": "Норильск",
+    "region": "Красноярский край"
+  },
+  {
+    "id": "gorod-novoazovsk-donetskaya-narodnaya-resp",
+    "name": "Новоазовск",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-novokuznetsk-kemerovskaya-oblast-kuzbass-obl",
+    "name": "Новокузнецк",
+    "region": "Кемеровская область"
+  },
+  {
+    "id": "gorod-novomoskovsk",
+    "name": "Новомосковск",
+    "region": "Тульская область"
+  },
+  {
+    "id": "gorod-novorossiysk",
+    "name": "Новороссийск",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-novoshakhtinsk",
+    "name": "Новошахтинск",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-novosibirsk",
+    "name": "Новосибирск",
+    "region": "Новосибирская область"
+  },
+  {
+    "id": "gorod-novyy-oskol",
+    "name": "Новый Оскол",
+    "region": "Белгородская область"
+  },
+  {
+    "id": "gorod-obninsk",
+    "name": "Обнинск",
+    "region": "Калужская область"
+  },
+  {
+    "id": "gorod-oboyan",
+    "name": "Обоянь",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-oktyabrskiy",
+    "name": "Октябрьский",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-okulovka",
+    "name": "Окуловка",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "gorod-omsk",
+    "name": "Омск",
+    "region": "Омская область"
+  },
+  {
+    "id": "gorod-orel-orlovskaya-obl",
+    "name": "Орел",
+    "region": "Орловская область"
+  },
+  {
+    "id": "gorod-orenburg",
+    "name": "Оренбург",
+    "region": "Оренбургская область"
+  },
+  {
+    "id": "gorod-penza",
+    "name": "Пенза",
+    "region": "Пензенская область"
+  },
+  {
+    "id": "gorod-perm",
+    "name": "Пермь",
+    "region": "Пермский край"
+  },
+  {
+    "id": "gorod-pervomaysk-nizhegorodskaya-gorkovskaya-obl",
+    "name": "Первомайск",
+    "region": "Нижегородская область"
+  },
+  {
+    "id": "gorod-petrozavodsk",
+    "name": "Петрозаводск",
+    "region": "Карелия Республика"
+  },
+  {
+    "id": "gorod-priozersk",
+    "name": "Приозерск",
+    "region": "Ленинградская область"
+  },
+  {
+    "id": "gorod-pskov",
+    "name": "Псков",
+    "region": "Псковская область"
+  },
+  {
+    "id": "gorod-pyatigorsk",
+    "name": "Пятигорск",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-rossosh",
+    "name": "Россошь",
+    "region": "Воронежская область"
+  },
+  {
+    "id": "gorod-rostov-na-donu",
+    "name": "Ростов-на-Дону",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-rubezhnoe-luganskaya-narodnaya-resp",
+    "name": "Рубежное",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "gorod-ryazan-ryazanskaya-obl",
+    "name": "Рязань",
+    "region": "Рязанская область"
+  },
+  {
+    "id": "gorod-rylsk",
+    "name": "Рыльск",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-salavat",
+    "name": "Салават",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-salsk",
+    "name": "Сальск",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-samara",
+    "name": "Самара",
+    "region": "Самарская область"
+  },
+  {
+    "id": "gorod-sankt-peterburg",
+    "name": "Санкт-Петербург",
+    "region": "Санкт-Петербург"
+  },
+  {
+    "id": "gorod-saransk",
+    "name": "Саранск",
+    "region": "Мордовия Республика"
+  },
+  {
+    "id": "gorod-saratov",
+    "name": "Саратов",
+    "region": "Саратовская область"
+  },
+  {
+    "id": "gorod-sevastopol",
+    "name": "Севастополь",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-severodonetsk-luganskaya-narodnaya-resp",
+    "name": "Северодонецк",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "gorod-severodvinsk",
+    "name": "Северодвинск",
+    "region": "Архангельская область"
+  },
+  {
+    "id": "gorod-shakhtyorsk",
+    "name": "Шахтёрск",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-shebekino-belgorodskaya-obl",
+    "name": "Шебекино",
+    "region": "Белгородская область"
+  },
+  {
+    "id": "gorod-sibay",
+    "name": "Сибай",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-simferopol",
+    "name": "Симферополь",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-slyudyanka",
+    "name": "Слюдянка",
+    "region": "Иркутская область"
+  },
+  {
+    "id": "gorod-smolensk",
+    "name": "Смоленск",
+    "region": "Смоленская область"
+  },
+  {
+    "id": "gorod-snezhnoe",
+    "name": "Снежное",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-sochi",
+    "name": "Сочи",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-sortavala",
+    "name": "Сортавала",
+    "region": "Карелия Республика"
+  },
+  {
+    "id": "gorod-staraya-russa",
+    "name": "Старая Русса",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "gorod-starobelsk",
+    "name": "Старобельск",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "gorod-staryy-oskol-belgorodskaya-obl",
+    "name": "Старый Оскол",
+    "region": "Белгородская область"
+  },
+  {
+    "id": "gorod-stavropol",
+    "name": "Ставрополь",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-sterlitamak-bashkortostan-resp",
+    "name": "Стерлитамак",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-sudak",
+    "name": "Судак",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-svetlogorsk-kaliningradskaya-obl",
+    "name": "Светлогорск",
+    "region": "Калининградская область"
+  },
+  {
+    "id": "gorod-taganrog",
+    "name": "Таганрог",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-tambov",
+    "name": "Тамбов",
+    "region": "Тамбовская область"
+  },
+  {
+    "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+    "name": "Теберда",
+    "region": "Карачаево-Черкесская Республика"
+  },
+  {
+    "id": "gorod-teykovo",
+    "name": "Тейково",
+    "region": "Ивановская область"
+  },
+  {
+    "id": "gorod-tokmak",
+    "name": "Токмак",
+    "region": "Запорожская область"
+  },
+  {
+    "id": "gorod-tolyatti",
+    "name": "Тольятти",
+    "region": "Самарская область"
+  },
+  {
+    "id": "gorod-tomsk",
+    "name": "Томск",
+    "region": "Томская область"
+  },
+  {
+    "id": "gorod-torez",
+    "name": "Торез",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-tuapse",
+    "name": "Туапсе",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "gorod-tula",
+    "name": "Тула",
+    "region": "Тульская область"
+  },
+  {
+    "id": "gorod-tuymazy",
+    "name": "Туймазы",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-tver-tverskaya-obl",
+    "name": "Тверь",
+    "region": "Тверская область"
+  },
+  {
+    "id": "gorod-tyumen",
+    "name": "Тюмень",
+    "region": "Тюменская область"
+  },
+  {
+    "id": "gorod-ufa-bashkortostan-resp",
+    "name": "Уфа",
+    "region": "Башкортостан Республика"
+  },
+  {
+    "id": "gorod-ulan-ude",
+    "name": "Улан-Удэ",
+    "region": "Бурятия Республика"
+  },
+  {
+    "id": "gorod-ulyanovsk",
+    "name": "Ульяновск",
+    "region": "Ульяновская область"
+  },
+  {
+    "id": "gorod-valday",
+    "name": "Валдай",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "gorod-valuyki",
+    "name": "Валуйки",
+    "region": "Белгородская область"
+  },
+  {
+    "id": "gorod-velikiy-novgorod-novgorodskaya-obl",
+    "name": "Великий Новгород",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "gorod-vladikavkaz",
+    "name": "Владикавказ",
+    "region": "Северная Осетия - Алания Республика"
+  },
+  {
+    "id": "gorod-vladimir",
+    "name": "Владимир",
+    "region": "Владимирская область"
+  },
+  {
+    "id": "gorod-vladivostok",
+    "name": "Владивосток",
+    "region": "Приморский край"
+  },
+  {
+    "id": "gorod-volgodonsk",
+    "name": "Волгодонск",
+    "region": "Ростовская область"
+  },
+  {
+    "id": "gorod-volgograd",
+    "name": "Волгоград",
+    "region": "Волгоградская область"
+  },
+  {
+    "id": "gorod-volnovakha",
+    "name": "Волноваха",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-vologda",
+    "name": "Вологда",
+    "region": "Вологодская область"
+  },
+  {
+    "id": "gorod-voronezh",
+    "name": "Воронеж",
+    "region": "Воронежская область"
+  },
+  {
+    "id": "gorod-vyborg",
+    "name": "Выборг",
+    "region": "Ленинградская область"
+  },
+  {
+    "id": "gorod-yakutsk",
+    "name": "Якутск",
+    "region": "Саха (Якутия) Республика"
+  },
+  {
+    "id": "gorod-yalta",
+    "name": "Ялта",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "gorod-yaroslavl",
+    "name": "Ярославль",
+    "region": "Ярославская область"
+  },
+  {
+    "id": "gorod-yasinovataya",
+    "name": "Ясиноватая",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "gorod-yoshkar-ola",
+    "name": "Йошкар-Ола",
+    "region": "Марий Эл Республика"
+  },
+  {
+    "id": "gorod-zelenogradsk",
+    "name": "Зеленоградск",
+    "region": "Калининградская область"
+  },
+  {
+    "id": "gorod-zheleznogorsk-kurskaya-obl",
+    "name": "Железногорск",
+    "region": "Курская область"
+  },
+  {
+    "id": "gorod-zheleznovodsk",
+    "name": "Железноводск",
+    "region": "Ставропольский край"
+  },
+  {
+    "id": "gorod-znamensk",
+    "name": "Знаменск",
+    "region": "Астраханская область"
+  },
+  {
+    "id": "pgt-belovodsk-luganskaya-narodnaya-resp",
+    "name": "Беловодск",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "pgt-gurzuf",
+    "name": "Гурзуф",
+    "region": "Крым Республика"
+  },
+  {
+    "id": "pgt-korenevo",
+    "name": "Коренево",
+    "region": "Курская область"
+  },
+  {
+    "id": "pgt-krasnaya-polyana-krasnodarskiy-kray",
+    "name": "Красная Поляна",
+    "region": "Краснодарский край"
+  },
+  {
+    "id": "pgt-markovka-luganskaya-narodnaya-resp",
+    "name": "Марковка",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "pgt-novoaydar-luganskaya-narodnaya-resp",
+    "name": "Новоайдар",
+    "region": "Луганская Народная Республика"
+  },
+  {
+    "id": "pgt-sedovo-donetskaya-narodnaya-resp",
+    "name": "Седово",
+    "region": "Донецкая Народная Республика"
+  },
+  {
+    "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+    "name": "Шерегеш",
+    "region": "Кемеровская область"
+  },
+  {
+    "id": "rp-khvoynaya",
+    "name": "Хвойная",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "rp-konyshevka",
+    "name": "Конышевка",
+    "region": "Курская область"
+  },
+  {
+    "id": "rp-kresttsy",
+    "name": "Крестцы",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "rp-lyubytino",
+    "name": "Любытино",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "rp-uglovka",
+    "name": "Угловка",
+    "region": "Новгородская область"
+  },
+  {
+    "id": "selo-arkhyz",
+    "name": "Архыз",
+    "region": "Карачаево-Черкесская республика"
+  }
+]

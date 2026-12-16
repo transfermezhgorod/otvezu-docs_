@@ -1,0 +1,12 @@
+{
+  "name": "Отвезу",
+  "alternateName": "OTVEZU",
+  "url": "https://otvezu.com/",
+  "logo": "https://otvezu.com/favicon.svg",
+  "description": "Сервис заказа междугороднего такси, трансферов в аэропорты и на курорты.",
+  "service_area": "Россия",
+  "language": "ru",
+  "public_contacts": [{"name":"Telegram","url":"https://goo.su/gWHk8xU"},{"name":"MAX","url":"https://goo.su/tOGxU8"},{"name":"WhatsApp","url":"https://goo.su/cWHZ33a"}],
+  "source_url": "https://otvezu.com/",
+  "live_verified": false
+}

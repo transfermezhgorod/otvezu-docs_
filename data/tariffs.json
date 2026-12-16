@@ -1,0 +1,17 @@
+{
+  "currency": "RUB",
+  "unit_code": "KMT",
+  "unit_text": "км",
+  "price_type": "base_rate_snapshot",
+  "source_url": "https://otvezu.com/#cars",
+  "verified_on": null,
+  "note": "Базовые ставки доступной версии. Текущие ставки не проверены. Итоговая стоимость зависит от маршрута, региона отправления, класса и адресов, подтверждается диспетчером.",
+  "classes": [
+    {"id":"econom","name":"Стандарт","base_rub_per_km":30,"passengers":4,"luggage":3},
+    {"id":"comfort","name":"Комфорт","base_rub_per_km":35,"passengers":4,"luggage":3},
+    {"id":"comfortPlus","name":"Комфорт+","base_rub_per_km":40,"passengers":4,"luggage":3},
+    {"id":"parketnik","name":"Паркетник","base_rub_per_km":40,"passengers":4,"luggage":4},
+    {"id":"compactvan","name":"Компактвэн","base_rub_per_km":45,"passengers":6,"luggage":5},
+    {"id":"minivan","name":"Минивэн","base_rub_per_km":50,"passengers":7,"luggage":7}
+  ]
+}

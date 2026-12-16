@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Organization","@id":"https://otvezu.com/#organization","name":"Отвезу","alternateName":"OTVEZU","url":"https://otvezu.com/","logo":"https://otvezu.com/favicon.svg"},
+    {"@type":"WebSite","@id":"https://otvezu.com/#website","name":"Отвезу","url":"https://otvezu.com/","inLanguage":"ru","publisher":{"@id":"https://otvezu.com/#organization"}},
+    {"@type":"TaxiService","@id":"https://otvezu.com/#taxi-service","name":"Междугороднее такси Отвезу","serviceType":"Междугороднее такси и трансферы","url":"https://otvezu.com/","provider":{"@id":"https://otvezu.com/#organization"},"areaServed":{"@type":"Country","name":"Россия"},"description":"Заказ междугороднего такси за автомобиль, трансферов в аэропорты и на курорты. Предварительный расчёт на сайте, итоговые условия согласуются с диспетчером."}
+  ]
+}

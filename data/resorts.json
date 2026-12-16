@@ -1,0 +1,1290 @@
+[
+  {
+    "from": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-krasnodar/gorod-sochi/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-sochi/gorod-krasnodar/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-anapa",
+      "name": "Анапа",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-krasnodar/gorod-anapa/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-anapa",
+      "name": "Анапа",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-anapa/gorod-krasnodar/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-gelendzhik",
+      "name": "Геленджик",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-krasnodar/gorod-gelendzhik/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-gelendzhik",
+      "name": "Геленджик",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-gelendzhik/gorod-krasnodar/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "to": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-rostov-na-donu/gorod-sochi/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "url": "https://otvezu.com/gorod-sochi/gorod-rostov-na-donu/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-pyatigorsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-pyatigorsk/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-pyatigorsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-pyatigorsk/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-yalta",
+      "name": "Ялта",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-simferopol/gorod-yalta/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-yalta",
+      "name": "Ялта",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-yalta/gorod-simferopol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/selo-arkhyz/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/selo-arkhyz/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-teberda-karachaevo-cherkesskaya-resp/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-teberda-karachaevo-cherkesskaya-resp/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/selo-arkhyz/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/selo-arkhyz/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-teberda-karachaevo-cherkesskaya-resp/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-teberda-karachaevo-cherkesskaya-resp/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "url": "https://otvezu.com/gorod-pyatigorsk/selo-arkhyz/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "to": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/selo-arkhyz/gorod-pyatigorsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-pyatigorsk/gorod-teberda-karachaevo-cherkesskaya-resp/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-pyatigorsk",
+      "name": "Пятигорск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-teberda-karachaevo-cherkesskaya-resp/gorod-pyatigorsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "url": "https://otvezu.com/gorod-kislovodsk/selo-arkhyz/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "to": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/selo-arkhyz/gorod-kislovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-kislovodsk/gorod-teberda-karachaevo-cherkesskaya-resp/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-teberda-karachaevo-cherkesskaya-resp/gorod-kislovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-cherkessk",
+      "name": "Черкесск",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "url": "https://otvezu.com/gorod-cherkessk/selo-arkhyz/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "selo-arkhyz",
+      "name": "Архыз",
+      "region": "Карачаево-Черкесская республика"
+    },
+    "to": {
+      "id": "gorod-cherkessk",
+      "name": "Черкесск",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/selo-arkhyz/gorod-cherkessk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-cherkessk",
+      "name": "Черкесск",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-cherkessk/gorod-teberda-karachaevo-cherkesskaya-resp/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-teberda-karachaevo-cherkesskaya-resp",
+      "name": "Теберда",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "to": {
+      "id": "gorod-cherkessk",
+      "name": "Черкесск",
+      "region": "Карачаево-Черкесская Республика"
+    },
+    "url": "https://otvezu.com/gorod-teberda-karachaevo-cherkesskaya-resp/gorod-cherkessk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-kislovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-kislovodsk/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-essentuki",
+      "name": "Ессентуки",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-essentuki/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-essentuki",
+      "name": "Ессентуки",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-essentuki/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-zheleznovodsk",
+      "name": "Железноводск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-zheleznovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-zheleznovodsk",
+      "name": "Железноводск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-zheleznovodsk/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-nalchik",
+      "name": "Нальчик",
+      "region": "Кабардино-Балкарская Республика"
+    },
+    "url": "https://otvezu.com/gorod-mineralnye-vody-stavropolskiy-kray/gorod-nalchik/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-nalchik",
+      "name": "Нальчик",
+      "region": "Кабардино-Балкарская Республика"
+    },
+    "to": {
+      "id": "gorod-mineralnye-vody-stavropolskiy-kray",
+      "name": "Минеральные Воды",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-nalchik/gorod-mineralnye-vody-stavropolskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-kislovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kislovodsk",
+      "name": "Кисловодск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-kislovodsk/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-essentuki",
+      "name": "Ессентуки",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-essentuki/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-essentuki",
+      "name": "Ессентуки",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-essentuki/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-zheleznovodsk",
+      "name": "Железноводск",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-zheleznovodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-zheleznovodsk",
+      "name": "Железноводск",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-zheleznovodsk/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "to": {
+      "id": "gorod-nalchik",
+      "name": "Нальчик",
+      "region": "Кабардино-Балкарская Республика"
+    },
+    "url": "https://otvezu.com/gorod-stavropol/gorod-nalchik/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-nalchik",
+      "name": "Нальчик",
+      "region": "Кабардино-Балкарская Республика"
+    },
+    "to": {
+      "id": "gorod-stavropol",
+      "name": "Ставрополь",
+      "region": "Ставропольский край"
+    },
+    "url": "https://otvezu.com/gorod-nalchik/gorod-stavropol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-tuapse",
+      "name": "Туапсе",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-krasnodar/gorod-tuapse/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-tuapse",
+      "name": "Туапсе",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-krasnodar",
+      "name": "Краснодар",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-tuapse/gorod-krasnodar/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "to": {
+      "id": "gorod-anapa",
+      "name": "Анапа",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-rostov-na-donu/gorod-anapa/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-anapa",
+      "name": "Анапа",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "url": "https://otvezu.com/gorod-anapa/gorod-rostov-na-donu/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "to": {
+      "id": "gorod-gelendzhik",
+      "name": "Геленджик",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-rostov-na-donu/gorod-gelendzhik/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-gelendzhik",
+      "name": "Геленджик",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "url": "https://otvezu.com/gorod-gelendzhik/gorod-rostov-na-donu/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "to": {
+      "id": "gorod-tuapse",
+      "name": "Туапсе",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-rostov-na-donu/gorod-tuapse/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-tuapse",
+      "name": "Туапсе",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-rostov-na-donu",
+      "name": "Ростов-на-Дону",
+      "region": "Ростовская область"
+    },
+    "url": "https://otvezu.com/gorod-tuapse/gorod-rostov-na-donu/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "pgt-krasnaya-polyana-krasnodarskiy-kray",
+      "name": "Красная Поляна",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/gorod-sochi/pgt-krasnaya-polyana-krasnodarskiy-kray/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "pgt-krasnaya-polyana-krasnodarskiy-kray",
+      "name": "Красная Поляна",
+      "region": "Краснодарский край"
+    },
+    "to": {
+      "id": "gorod-sochi",
+      "name": "Сочи",
+      "region": "Краснодарский край"
+    },
+    "url": "https://otvezu.com/pgt-krasnaya-polyana-krasnodarskiy-kray/gorod-sochi/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-alushta",
+      "name": "Алушта",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-simferopol/gorod-alushta/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-alushta",
+      "name": "Алушта",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-alushta/gorod-simferopol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-evpatoriya",
+      "name": "Евпатория",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-simferopol/gorod-evpatoriya/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-evpatoriya",
+      "name": "Евпатория",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-evpatoriya/gorod-simferopol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-sudak",
+      "name": "Судак",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-simferopol/gorod-sudak/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sudak",
+      "name": "Судак",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-sudak/gorod-simferopol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-feodosiya",
+      "name": "Феодосия",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-simferopol/gorod-feodosiya/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-feodosiya",
+      "name": "Феодосия",
+      "region": "Крым Республика"
+    },
+    "to": {
+      "id": "gorod-simferopol",
+      "name": "Симферополь",
+      "region": "Крым Республика"
+    },
+    "url": "https://otvezu.com/gorod-feodosiya/gorod-simferopol/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-barnaul",
+      "name": "Барнаул",
+      "region": "Алтайский край"
+    },
+    "to": {
+      "id": "gorod-belokurikha",
+      "name": "Белокуриха",
+      "region": "Алтайский край"
+    },
+    "url": "https://otvezu.com/gorod-barnaul/gorod-belokurikha/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-belokurikha",
+      "name": "Белокуриха",
+      "region": "Алтайский край"
+    },
+    "to": {
+      "id": "gorod-barnaul",
+      "name": "Барнаул",
+      "region": "Алтайский край"
+    },
+    "url": "https://otvezu.com/gorod-belokurikha/gorod-barnaul/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-gorno-altaysk",
+      "name": "Горно-Алтайск",
+      "region": "Алтай Республика"
+    },
+    "to": {
+      "id": "gorod-belokurikha",
+      "name": "Белокуриха",
+      "region": "Алтайский край"
+    },
+    "url": "https://otvezu.com/gorod-gorno-altaysk/gorod-belokurikha/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-belokurikha",
+      "name": "Белокуриха",
+      "region": "Алтайский край"
+    },
+    "to": {
+      "id": "gorod-gorno-altaysk",
+      "name": "Горно-Алтайск",
+      "region": "Алтай Республика"
+    },
+    "url": "https://otvezu.com/gorod-belokurikha/gorod-gorno-altaysk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kemerovo-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Кемерово",
+      "region": "Кемеровская область"
+    },
+    "to": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "url": "https://otvezu.com/gorod-kemerovo-kemerovskaya-oblast-kuzbass-obl/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "to": {
+      "id": "gorod-kemerovo-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Кемерово",
+      "region": "Кемеровская область"
+    },
+    "url": "https://otvezu.com/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/gorod-kemerovo-kemerovskaya-oblast-kuzbass-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-novokuznetsk-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Новокузнецк",
+      "region": "Кемеровская область"
+    },
+    "to": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "url": "https://otvezu.com/gorod-novokuznetsk-kemerovskaya-oblast-kuzbass-obl/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "to": {
+      "id": "gorod-novokuznetsk-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Новокузнецк",
+      "region": "Кемеровская область"
+    },
+    "url": "https://otvezu.com/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/gorod-novokuznetsk-kemerovskaya-oblast-kuzbass-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-novosibirsk",
+      "name": "Новосибирск",
+      "region": "Новосибирская область"
+    },
+    "to": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "url": "https://otvezu.com/gorod-novosibirsk/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl",
+      "name": "Шерегеш",
+      "region": "Кемеровская область"
+    },
+    "to": {
+      "id": "gorod-novosibirsk",
+      "name": "Новосибирск",
+      "region": "Новосибирская область"
+    },
+    "url": "https://otvezu.com/pgt-sheregesh-kemerovskaya-oblast-kuzbass-obl/gorod-novosibirsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-irkutsk-irkutskaya-obl",
+      "name": "Иркутск",
+      "region": "Иркутская область"
+    },
+    "to": {
+      "id": "gorod-baykalsk",
+      "name": "Байкальск",
+      "region": "Иркутская область"
+    },
+    "url": "https://otvezu.com/gorod-irkutsk-irkutskaya-obl/gorod-baykalsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-baykalsk",
+      "name": "Байкальск",
+      "region": "Иркутская область"
+    },
+    "to": {
+      "id": "gorod-irkutsk-irkutskaya-obl",
+      "name": "Иркутск",
+      "region": "Иркутская область"
+    },
+    "url": "https://otvezu.com/gorod-baykalsk/gorod-irkutsk-irkutskaya-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-irkutsk-irkutskaya-obl",
+      "name": "Иркутск",
+      "region": "Иркутская область"
+    },
+    "to": {
+      "id": "gorod-slyudyanka",
+      "name": "Слюдянка",
+      "region": "Иркутская область"
+    },
+    "url": "https://otvezu.com/gorod-irkutsk-irkutskaya-obl/gorod-slyudyanka/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-slyudyanka",
+      "name": "Слюдянка",
+      "region": "Иркутская область"
+    },
+    "to": {
+      "id": "gorod-irkutsk-irkutskaya-obl",
+      "name": "Иркутск",
+      "region": "Иркутская область"
+    },
+    "url": "https://otvezu.com/gorod-slyudyanka/gorod-irkutsk-irkutskaya-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-petrozavodsk",
+      "name": "Петрозаводск",
+      "region": "Карелия Республика"
+    },
+    "to": {
+      "id": "gorod-sortavala",
+      "name": "Сортавала",
+      "region": "Карелия Республика"
+    },
+    "url": "https://otvezu.com/gorod-petrozavodsk/gorod-sortavala/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sortavala",
+      "name": "Сортавала",
+      "region": "Карелия Республика"
+    },
+    "to": {
+      "id": "gorod-petrozavodsk",
+      "name": "Петрозаводск",
+      "region": "Карелия Республика"
+    },
+    "url": "https://otvezu.com/gorod-sortavala/gorod-petrozavodsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sankt-peterburg",
+      "name": "Санкт-Петербург",
+      "region": "Санкт-Петербург"
+    },
+    "to": {
+      "id": "gorod-sortavala",
+      "name": "Сортавала",
+      "region": "Карелия Республика"
+    },
+    "url": "https://otvezu.com/gorod-sankt-peterburg/gorod-sortavala/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sortavala",
+      "name": "Сортавала",
+      "region": "Карелия Республика"
+    },
+    "to": {
+      "id": "gorod-sankt-peterburg",
+      "name": "Санкт-Петербург",
+      "region": "Санкт-Петербург"
+    },
+    "url": "https://otvezu.com/gorod-sortavala/gorod-sankt-peterburg/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-sankt-peterburg",
+      "name": "Санкт-Петербург",
+      "region": "Санкт-Петербург"
+    },
+    "to": {
+      "id": "gorod-priozersk",
+      "name": "Приозерск",
+      "region": "Ленинградская область"
+    },
+    "url": "https://otvezu.com/gorod-sankt-peterburg/gorod-priozersk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-priozersk",
+      "name": "Приозерск",
+      "region": "Ленинградская область"
+    },
+    "to": {
+      "id": "gorod-sankt-peterburg",
+      "name": "Санкт-Петербург",
+      "region": "Санкт-Петербург"
+    },
+    "url": "https://otvezu.com/gorod-priozersk/gorod-sankt-peterburg/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kaliningrad",
+      "name": "Калининград",
+      "region": "Калининградская область"
+    },
+    "to": {
+      "id": "gorod-svetlogorsk-kaliningradskaya-obl",
+      "name": "Светлогорск",
+      "region": "Калининградская область"
+    },
+    "url": "https://otvezu.com/gorod-kaliningrad/gorod-svetlogorsk-kaliningradskaya-obl/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-svetlogorsk-kaliningradskaya-obl",
+      "name": "Светлогорск",
+      "region": "Калининградская область"
+    },
+    "to": {
+      "id": "gorod-kaliningrad",
+      "name": "Калининград",
+      "region": "Калининградская область"
+    },
+    "url": "https://otvezu.com/gorod-svetlogorsk-kaliningradskaya-obl/gorod-kaliningrad/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-kaliningrad",
+      "name": "Калининград",
+      "region": "Калининградская область"
+    },
+    "to": {
+      "id": "gorod-zelenogradsk",
+      "name": "Зеленоградск",
+      "region": "Калининградская область"
+    },
+    "url": "https://otvezu.com/gorod-kaliningrad/gorod-zelenogradsk/",
+    "category": "resort"
+  },
+  {
+    "from": {
+      "id": "gorod-zelenogradsk",
+      "name": "Зеленоградск",
+      "region": "Калининградская область"
+    },
+    "to": {
+      "id": "gorod-kaliningrad",
+      "name": "Калининград",
+      "region": "Калининградская область"
+    },
+    "url": "https://otvezu.com/gorod-zelenogradsk/gorod-kaliningrad/",
+    "category": "resort"
+  }
+]
